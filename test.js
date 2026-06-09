@@ -30,7 +30,7 @@ const calculator = {
         return a * b;
     }
 };
-
+//Create a Cipher that Encrypts a message!!
 function ceacarCipher(unshifted, shiftFactor) {
     
 }
